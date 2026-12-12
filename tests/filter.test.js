@@ -49,3 +49,14 @@ test("sorts users by name in ascending order without mutating input", () => {
   );
   assert.equal(sampleUsers[0].name, "Zara Khan");
 });
+
+
+test("sorts users by name in descending order", () => {
+  const result = sortUsers(sampleUsers, "name-desc");
+
+  assert.deepEqual(
+    result.map((user) => user.name),
+    ["Zara Khan", "Mina Ali", "Adam Lee"],
+  );
+});
+
