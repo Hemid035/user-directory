@@ -1,0 +1,58 @@
+export const users = [
+  {
+    id: 1,
+    name: "Aisha Mammadova",
+    email: "aisha@example.com",
+    role: "Frontend Developer",
+    department: "Engineering",
+  },
+  {
+    id: 2,
+    name: "David Smith",
+    email: "david@example.com",
+    role: "Product Designer",
+    department: "Design",
+  },
+  {
+    id: 3,
+    name: "Leyla Aliyeva",
+    email: "leyla@example.com",
+    role: "Backend Developer",
+    department: "Engineering",
+  },
+  {
+    id: 4,
+    name: "Michael Brown",
+    email: "michael@example.com",
+    role: "Marketing Specialist",
+    department: "Marketing",
+  },
+  {
+    id: 5,
+    name: "Nigar Hasanli",
+    email: "nigar@example.com",
+    role: "HR Manager",
+    department: "Human Resources",
+  },
+  {
+    id: 6,
+    name: "John Wilson",
+    email: "john@example.com",
+    role: "UX Designer",
+    department: "Design",
+  },
+  {
+    id: 7,
+    name: "Sara Karimova",
+    email: "sara@example.com",
+    role: "QA Engineer",
+    department: "Engineering",
+  },
+  {
+    id: 8,
+    name: "Emily Davis",
+    email: "emily@example.com",
+    role: "Content Strategist",
+    department: "Marketing",
+  },
+];
